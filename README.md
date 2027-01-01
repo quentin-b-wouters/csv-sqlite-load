@@ -1,0 +1,1 @@
+Import a CSV file into SQLite and print the imported rows as a Markdown table. Empty files produce an empty table.
